@@ -24,7 +24,5 @@ I am a passionate web developer interested in creating modern, responsive and us
 3. Open `index.html` in your browser.
 
 ## Author
-Your Name
+Nisha kahar
 
-## Live Website
-Add your GitHub Pages link here after deployment.
